@@ -1,0 +1,2 @@
+# Keep exported script bytes exactly as they came out of Studio (no line-ending conversion)
+* -text
